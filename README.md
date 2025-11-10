@@ -1,2 +1,2 @@
-# test
+# Test repo
 For testing purposes
